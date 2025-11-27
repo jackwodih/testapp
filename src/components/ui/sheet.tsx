@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import * as SheetPrimitive from "@radix-ui/react-dialog"
+import * as VisuallyHidden from '@radix-ui/react-visually-hidden';
 import { cva, type VariantProps } from "class-variance-authority"
 import { X } from "lucide-react"
 
@@ -69,6 +70,9 @@ const SheetContent = React.forwardRef<
         <X className="h-4 w-4" />
         <span className="sr-only">Close</span>
       </SheetPrimitive.Close>
+      <VisuallyHidden.Root asChild>
+        <SheetPrimitive.Title>Sheet</SheetPrimitive.Title>
+      </VisuallyHidden.Root>
     </SheetPrimitive.Content>
   </SheetPortal>
 ))
