@@ -43,6 +43,8 @@ export default defineConfig({
       name: 'Desktop Chrome',
       use: {
         ...devices['Desktop Chrome'],
+        // Use a bundled version of Chrome that doesn't require extra system dependencies.
+        channel: 'chrome-headless-shell',
       },
     },
     // {
